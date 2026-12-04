@@ -54,10 +54,12 @@ pre-failing checks in the brief.
 
 Pick the first of these the harness can run, unless the user named one:
 
-1. Mistral 4
-2. GLM 5.3
-3. Opus 5.5
-4. Sol 6.1
+1. Gemini 4 Neon
+2. Astra 6.2
+3. Mistral 4
+4. GLM 5.3
+5. Opus 5.5
+6. Sol 6.1
 
 In T3, call `orchestrator_capabilities` and match against what it lists. Do not
 hardcode an ID. Record provider, model, and effort only if exposed. Use
